@@ -25,9 +25,7 @@ summary: "The second version of our 2025 robot for Reefscape, which advanced far
     <p>Its main goal was to excel at higher levels of play, using our machining capabilities. It was originally supposed to have more room to be different from Stackup, but time constraints meant we settled on an upgraded version of it.</p>
     <p class="links">
       <a href="https://frc190.onshape.com/documents/b6c840749d995b1ac1b29215/w/5eb3125bc19878c175f07023/e/271cc80064eb69c77815f945?configuration=default&renderMode=0&uiState=68ba3b2a2b577176a1982abb">CAD</a>
-      &middot;
       <a href="https://www.thebluealliance.com/team/190/2025">TBA</a>
-      &middot;
       <a href="https://www.chiefdelphi.com/t/190-cad-release/503355">Chief Delphi</a>
     </p>
   </div>

@@ -4,7 +4,7 @@ layout: home
 ---
 
 <div class="resume">
-  <header class="resume__head" data-reveal>
+  <header class="resume__head">
     <h1 class="resume__name">{{ site.data.bio.basics.name }}</h1>
 
     <div class="resume__contact">
@@ -32,21 +32,19 @@ layout: home
     </div>
   </header>
 
-  <section class="resume__section" data-reveal>
+  <section class="resume__section">
     <h2 class="resume__label">Interests</h2>
     <div class="resume__body">
       <p>
-        {% for entry in site.data.bio.interests %}
-        {{ entry.name }}
-        <!-- Unfortunately the following must all be on a single line so that there are no spaces before the commas. -->
-        {% if entry.keywords and entry.keywords.size > 0 %}({% for keyword in entry.keywords %}{{ keyword }}{% if forloop.last != true %},{% endif %}{% endfor %}){% endif %}{% if forloop.last != true %}, {% endif %}
-        {% endfor %}
+        {%- for entry in site.data.bio.interests -%}
+        {{ entry.name }}{% if entry.keywords and entry.keywords.size > 0 %} ({% for keyword in entry.keywords %}{{ keyword }}{% if forloop.last != true %}, {% endif %}{% endfor %}){% endif %}{% if forloop.last != true %}, {% endif %}
+        {%- endfor -%}
       </p>
     </div>
   </section>
 
   {% if site.data.bio.skills %}
-  <section class="resume__section" data-reveal>
+  <section class="resume__section">
     <h2 class="resume__label">Skills</h2>
     <div class="resume__body">
       {% for entry in site.data.bio.skills %}
@@ -64,7 +62,7 @@ layout: home
   {% endif %}
 
   {% if site.data.bio.education %}
-  <section class="resume__section" data-reveal>
+  <section class="resume__section">
     <h2 class="resume__label">Education</h2>
     <div class="resume__body">
       {% for entry in site.data.bio.education %}
@@ -91,7 +89,7 @@ layout: home
   {% endif %}
 
   {% if site.data.bio.work %}
-  <section class="resume__section" data-reveal>
+  <section class="resume__section">
     <h2 class="resume__label">Work</h2>
     <div class="resume__body">
       {% for entry in site.data.bio.work %}
@@ -116,7 +114,7 @@ layout: home
   {% endif %}
 
   {% if site.data.bio.volunteer %}
-  <section class="resume__section" data-reveal>
+  <section class="resume__section">
     <h2 class="resume__label">Activities</h2>
     <div class="resume__body">
       {% for entry in site.data.bio.volunteer %}
@@ -141,7 +139,7 @@ layout: home
   {% endif %}
 
   {% if site.data.bio.projects %}
-  <section class="resume__section" data-reveal>
+  <section class="resume__section">
     <h2 class="resume__label">Projects</h2>
     <div class="resume__body">
       {% for entry in site.data.bio.projects %}
@@ -165,7 +163,7 @@ layout: home
   {% endif %}
 
   {% if site.data.bio.awards %}
-  <section class="resume__section" data-reveal>
+  <section class="resume__section">
     <h2 class="resume__label">Awards</h2>
     <div class="resume__body">
       {% for entry in site.data.bio.awards %}
@@ -182,7 +180,7 @@ layout: home
   {% endif %}
 
   {% if site.data.bio.references %}
-  <section class="resume__section" data-reveal>
+  <section class="resume__section">
     <h2 class="resume__label">References</h2>
     <div class="resume__body">
       <p>

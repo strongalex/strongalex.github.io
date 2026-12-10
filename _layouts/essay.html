@@ -3,11 +3,11 @@ layout: home
 ---
 
 <article class="page page--essay">
-  <header class="page__head" data-reveal>
+  <header class="page__head">
     <h1 class="page__title">{{ page.title }}</h1>
     <span class="page__date">{{ page.date | date_to_string }}</span>
   </header>
-  <div class="prose" data-reveal style="--i:1">
+  <div class="prose">
     {{ content }}
   </div>
 </article>

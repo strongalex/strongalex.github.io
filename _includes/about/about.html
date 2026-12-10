@@ -11,20 +11,24 @@
       width="112" height="112"
       decoding="async" fetchpriority="high">
 
-    <h1 class="hero__name" data-reveal style="--i:1">{{ site.data.bio.basics.name }}</h1>
-    <p class="hero__label" data-reveal style="--i:2">{{ site.data.bio.basics.label }}</p>
-    <p class="hero__summary" data-reveal style="--i:3">{{ site.data.bio.basics.summary }}</p>
+    <h1 class="hero__name">{{ site.data.bio.basics.name }}</h1>
+    <p class="hero__label">{{ site.data.bio.basics.label }}</p>
+    <p class="hero__summary">{{ site.data.bio.basics.summary }}</p>
 
-    <div class="hero__social" data-reveal style="--i:4">
+    <div class="hero__social">
       {% if site.data.bio.basics.email %}
-        {% capture url %}mailto:{{ site.data.bio.basics.email }}{% endcapture %}
-        {% include about/social.html url=url name='envelope' %}
+        <a class="hero__link" href="mailto:{{ site.data.bio.basics.email }}">Email</a>
       {% endif %}
 
       {% for profile in site.data.bio.basics.profiles %}
-        {% capture url %}{{ profile.url }}{% endcapture %}
-        {% capture name %}{{ profile.network | downcase }}{% endcapture %}
-        {% include about/social.html url=url name=name %}
+        {% assign network = profile.network | downcase %}
+        <a class="hero__link" href="{{ profile.url }}" target="_blank" rel="noopener">
+          {%- case network -%}
+            {%- when 'github' -%}GitHub
+            {%- when 'linkedin' -%}LinkedIn
+            {%- else -%}{{ profile.network | capitalize }}
+          {%- endcase -%}
+        </a>
       {% endfor %}
     </div>
   </div>

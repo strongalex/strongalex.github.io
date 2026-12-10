@@ -25,9 +25,7 @@ summary: "The first version of our 2025 robot for Reefscape. My role was lead me
     <p>We went into the season planning to rebuild from the start. Stackup&rsquo;s main goal was to win our Week 1 competition.</p>
     <p class="links">
       <a href="https://frc190.onshape.com/documents/8a2726d5d7faa8a8c8571d66/v/af97062e79a41406438e8835/e/e6d0b198899ea73519561b9f?configuration=default&amp;renderMode=0&amp;uiState=6850cf7cfc4a844fd114b7ee">CAD</a>
-      &middot;
       <a href="https://www.thebluealliance.com/team/190/2025">TBA</a>
-      &middot;
       <a href="https://www.chiefdelphi.com/t/190-cad-release/503355">Chief Delphi</a>
     </p>
   </div>

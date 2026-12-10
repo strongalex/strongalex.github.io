@@ -65,9 +65,8 @@
       })();
     </script>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+    <link rel="preload" href="{{ '/fonts/barlow-400.woff2' | prepend: site.baseurl }}" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{{ '/fonts/barlow-semi-condensed-700.woff2' | prepend: site.baseurl }}" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="{{ '/css/site.css' | prepend: site.baseurl }}">
     <link rel="stylesheet" href="{{ '/css/rouge/' | prepend: site.baseurl | append: site.rouge-theme }}">
     <!-- Load MathJax if 'mathjax: true' is found in your _config.yml. -->

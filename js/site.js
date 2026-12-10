@@ -48,33 +48,6 @@
     if (!storedTheme()) root.setAttribute('data-theme', e.matches ? 'dark' : 'light');
   });
 
-  /* ------------------------------------------------------------ scroll reveal */
-
-  var revealed = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
-
-  if (reduceMotion || !('IntersectionObserver' in window)) {
-    revealed.forEach(function (el) { el.classList.add('is-in'); });
-  } else {
-    void root.offsetHeight; // commit the hidden state so the first reveal can transition
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (!entry.isIntersecting) return;
-        var el = entry.target;
-        io.unobserve(el);
-        el.classList.add('is-in');
-        // Once revealed, drop the reveal rules so hover transitions are not delayed.
-        el.addEventListener('transitionend', function done(e) {
-          if (e.target !== el || e.propertyName !== 'opacity') return;
-          el.removeEventListener('transitionend', done);
-          el.removeAttribute('data-reveal');
-        });
-      });
-    // threshold 0: reveal as soon as any part is on screen. A fraction of the element would
-    // never be reached by a tall block (a long project page) and it would stay hidden.
-    }, { threshold: 0, rootMargin: '0px 0px -4% 0px' });
-    revealed.forEach(function (el) { io.observe(el); });
-  }
-
   /* ------------------------------------------------------- images appear whole */
 
   // A big photo paints in line by line while it downloads. The stylesheet keeps every image

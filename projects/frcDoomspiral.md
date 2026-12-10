@@ -22,7 +22,6 @@ summary: "Our first robot for the 2026 game, REBUILT. It qualified the team for 
     <p>Its primary goals were to shoot yellow foam "Fuel" balls into an alliance Hub at the center of our side of the field, and to climb the rungs of a ladder-shaped Tower at the end of the match. The robot advanced far into the district championship and qualified the team for the world championships, where it also performed well. My main contributions were to the shooter subsystem. The robot was originally designed in Onshape.</p>
     <p class="links">
       <a href="https://frc190.onshape.com/documents/b452dd5a31bf95c6384826fb/v/9a4c2c25c61eed3915122777/e/934f62b4a3bd58acfff00615?configuration=default&renderMode=0&uiState=6a18f20ed4512fd9e5239b0f">CAD</a>
-      &middot;
       <a href="https://www.thebluealliance.com/team/190/2026">TBA</a>
     </p>
   </div>
