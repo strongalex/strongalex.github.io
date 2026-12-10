@@ -1117,7 +1117,8 @@ html.js img.is-loading[src] { opacity: 0; animation: img-failsafe .01s 8s forwar
   Block diagram drawn as inline SVG, so it takes the page's colors in both themes. Each figure
   carries a wide drawing and a narrower one; phones and tablets get the narrow one.
 */
-.prose > .split + .diagram { margin-top: clamp(40px, 5vw, 64px); }
+.prose > .split + .diagram,
+.prose > .split + .media-row { margin-top: clamp(40px, 5vw, 64px); }
 .diagram svg { display: block; width: 100%; height: auto; overflow: visible; }
 .diagram .diagram__tall { display: none; }
 .diagram .dg-box { fill: var(--bg); stroke: var(--rule); stroke-width: 1; }
