@@ -92,9 +92,25 @@ summary: "A battery monitor for FRC Team 190's pit. Lightbars on the charging ra
   </div>
 </div>
 
-<h2 id="app">The pit app</h2>
-<p>The app on the pit laptop mirrors the rack. Its Rack screen draws every bay as a card with the same lightbar beside the battery's name, status and readings, under a strip that names the battery to use next.</p>
-<p>TV mode turns the laptop into the pit's main display. The event livestream takes most of the screen. Beside it, a card in our bumper color shows our next match, with its place in the queue in the largest type on the screen. Below that sits the battery to grab, drawn with its lightbar, and a strip under the stream counts the matches until ours.</p>
+<div class="split split--stack">
+  <div class="split__text">
+    <h2 id="app">The pit app</h2>
+    <p>The app on the pit laptop mirrors the rack. Its Rack screen draws every bay as a card with the same lightbar beside the battery's name, status and readings, under a strip that names the battery to use next.</p>
+    <p>TV mode turns the laptop into the pit's main display. The event livestream takes most of the screen. Beside it, a card in our bumper color shows our next match, with its place in the queue in the largest type on the screen. Below that sits the battery to grab, drawn with its lightbar, and a strip under the stream counts the matches until ours.</p>
+  </div>
+  <div class="split__media">
+    <figure>
+      <img width="2000" height="814" src="../img/gompei/app-rack.jpg" alt="The app's Rack screen: fifteen dark bay cards in three columns, each with a small lightbar beside the battery's name, its status and its voltage, current and amp-hours, under a Use Next strip and status counts">
+      <figcaption>The Rack screen, with each bay's lightbar beside its battery</figcaption>
+    </figure>
+    <div class="media-row" style="--sum:1.6835;--row-h:560px">
+      <figure style="--ratio:1.6835">
+        <img width="2000" height="1188" src="../img/gompei/app-tv.jpg" alt="TV mode: a livestream area on the left, a blue card on the right reading Qual 27, Blue bumpers, On deck, a card below it naming battery 24-A in bay 1 with its lightbar, and a queue timeline and pit announcements along the bottom">
+        <figcaption>TV mode, running on a sample event</figcaption>
+      </figure>
+    </div>
+  </div>
+</div>
 
 <h2 id="stickers">Battery patterns and stickers</h2>
 <p>The system knows a battery by the bay it lives in, so a battery has to go back to its own bay. To make that easy, every battery gets its own pattern of red and white lights. While a battery is out, its empty bay shows that pattern, dimmed so it reads as empty.</p>
