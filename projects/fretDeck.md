@@ -71,6 +71,21 @@ report_label: "Read the Paper"
   </div>
 </div>
 
+<div class="media-row" style="--sum:3.5556;--row-h:420px">
+  <figure style="--ratio:1.7778">
+    <video class="loop" muted loop playsinline controls preload="none" poster="../img/fretdeck/pick-bench.jpg" aria-label="The differential pick on the bench, sliding its carriage along the rods while the pick turns">
+      <source src="../img/fretdeck/pick-bench.mp4" type="video/mp4">
+    </video>
+    <figcaption>The differential on the bench, sliding the carriage and turning the pick</figcaption>
+  </figure>
+  <figure style="--ratio:1.7778">
+    <video controls playsinline preload="none" width="960" height="540" poster="../img/fretdeck/pick-guitar.jpg" aria-label="The pick mounted on the guitar, plucking the strings">
+      <source src="../img/fretdeck/pick-guitar.mp4" type="video/mp4">
+    </video>
+    <figcaption>On the guitar, plucking the strings (sound on)</figcaption>
+  </figure>
+</div>
+
 <div class="split">
   <div class="split__text">
     <h2 id="fret-sliders">The fret sliders</h2>
