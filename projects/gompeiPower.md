@@ -4,7 +4,7 @@ type: project
 image: img/gompei/charging-rack.jpg
 title: "Gompei Power"
 date: "2026-2027"
-weight: 2.9
+weight: 6
 published: true
 labels:
   - Soldering

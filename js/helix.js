@@ -32,6 +32,16 @@
 
   function wrap(v, n) { return ((v % n) + n) % n; }
 
+  // A copy of the list in random order (Fisher-Yates).
+  function shuffled(list) {
+    var a = list.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+
   function init(host) {
     if (host.getAttribute('data-helix-ready')) return;
 
@@ -58,8 +68,10 @@
     // Normally they repeat evenly. Projects marked data-rare (the individual FRC robots)
     // appear once per strand while the others appear COMMON_REPEATS times, so the robots
     // turn up only now and then, evenly spaced with the other projects between them.
-    var rare = links.filter(function (a) { return a.hasAttribute('data-rare'); });
-    var common = links.filter(function (a) { return !a.hasAttribute('data-rare'); });
+    // The deal is shuffled on every visit, so the helix opens on different projects each time.
+    // Only the layout is shuffled: the links keep their list order for keyboard users.
+    var rare = shuffled(links.filter(function (a) { return a.hasAttribute('data-rare'); }));
+    var common = shuffled(links.filter(function (a) { return !a.hasAttribute('data-rare'); }));
     var layout = [[], []];
 
     // On a narrow screen the cylinder is small, so a long strand packs the cards so tightly that
@@ -88,7 +100,8 @@
       }
     } else {
       var each = N * Math.max(1, Math.round(16 / N)); // about 16 per strand, each project evenly
-      for (var u = 0; u < STRANDS; u++) for (var j = 0; j < each; j++) layout[u].push(links[j % N]);
+      var order = shuffled(links);
+      for (var u = 0; u < STRANDS; u++) for (var j = 0; j < each; j++) layout[u].push(order[j % N]);
     }
 
     var PER = layout[0].length;                   // cards per strand

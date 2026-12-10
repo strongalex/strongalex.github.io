@@ -4,7 +4,7 @@ type: project
 image: img/fretdeck/fret-deck.jpg
 title: "Fret Deck"
 date: "2026"
-weight: 4.5
+weight: 4
 published: true
 labels:
   - Mechanism Design
