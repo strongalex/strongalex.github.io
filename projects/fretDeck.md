@@ -13,6 +13,8 @@ labels:
   - Arduino
   - MIDI
 summary: "A self-playing electric guitar that a DJ cues from a controller. A differential pick plucks the strings while six sliders fret along the neck."
+report: img/fretdeck/fret-deck-paper.pdf
+report_label: "Read the Paper"
 ---
 <div class="split">
   <div class="split__text">
