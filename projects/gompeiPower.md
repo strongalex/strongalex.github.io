@@ -3,7 +3,7 @@ layout: project
 type: project
 image: img/gompei/charging-rack.jpg
 title: "Gompei Power"
-date: "2026"
+date: "2026-2027"
 weight: 2.9
 published: true
 labels:
@@ -11,13 +11,14 @@ labels:
   - Component Selection
   - PCB Design
   - KiCad
-  - Graphic Design
+  - CAD
+  - 3D Printing
 summary: "A battery monitor for FRC Team 190's pit. Lightbars on the charging rack show each battery's charge and which one goes on the robot next."
 ---
 <div class="split">
   <div class="split__text">
     <h1 class="subtitle">Battery charge monitor for an FRC pit</h1>
-    <p class="meta"><em>FRC Team 190, 2026</em></p>
+    <p class="meta"><em>FRC Team 190, 2026-2027</em></p>
 
     <p class="lead">Gompei Power is a battery monitor I designed and built for FRC Team 190's pit. It watches every battery in our charging rack and lights a bar on each bay, so anyone walking up can tell which battery goes on the robot next.</p>
     <p>Our pit runs five NOCO GEN5X3 chargers feeding a fifteen-bay battery rack in a WCP SuperPit. The chargers' own status lights are not visible from where they are mounted. They also can't say which full battery has rested longest or which one the drive team already used.</p>
@@ -37,15 +38,22 @@ summary: "A battery monitor for FRC Team 190's pit. Lightbars on the charging ra
     <h2 id="hardware">Hardware</h2>
     <p>The NOCO chargers have no data output, so the monitor measures each charger lead directly. An INA260 sensor sits in the positive wire between each charger bank and its battery and reports charge current and battery voltage. The monitor never controls charging. If it loses power, every battery keeps charging normally.</p>
     <p>For now the parts are off-the-shelf boards. An Arduino Nano reads the sensors, keeps time with a DS3231 clock, writes a log to an OpenLog microSD card and drives a NeoPixel stick on each bay. One 5 V supply powers the hub and all the lights.</p>
+    <p>I modeled and 3D printed the lightbars, the sensor pod cases and the electronics box that holds the hub.</p>
     <p>The INA260 only offers four I2C addresses, so each charger gets a pod of three sensors on its own channel of a TCA9548A mux.</p>
   </div>
   <div class="split__media">
     <figure>
-      <img width="1651" height="1239" src="../img/gompei/hub-bench.jpg" alt="A 3D-printed gray case with a black lid showing the Gompei Power logo, a goat's head over a battery gauge, standing on a workbench in front of the red battery rack with wires running between them">
-      <figcaption>The hub in its printed case, on the bench in front of the rack</figcaption>
+      <img width="1651" height="1239" src="../img/gompei/hub-bench.jpg" alt="The 3D-printed gray electronics box with a black lid showing the Gompei Power logo, a goat's head over a battery gauge, standing on a workbench in front of the red battery rack with wires running between them">
+      <figcaption>The electronics box, on the bench in front of the rack</figcaption>
     </figure>
   </div>
 </div>
+
+<figure class="diagram">
+  <svg class="diagram__wide" viewBox="-2 -2 1124 538" role="img" aria-labelledby="dg-wide-title" style="--dg-title:19px;--dg-sub:16px;--dg-label:15px"><title id="dg-wide-title">Gompei Power hardware: the chargers feed the battery rack through sensor pods, which report over I2C through a mux to an Arduino Nano. A clock feeds the Nano, and the Nano drives the lightbars, logs to a microSD card over serial and talks to an optional pit laptop over USB.</title><path class="dg-line" d="M330 42 L388 42"/><polygon class="dg-head" points="395,42 387,46.5 387,37.5"/><path class="dg-line" d="M725 42 L783 42"/><polygon class="dg-head" points="790,42 782,46.5 782,37.5"/><path class="dg-line" d="M560 84 L560 143"/><polygon class="dg-head" points="560,150 555.5,142 564.5,142"/><path class="dg-line" d="M560 234 L560 293"/><polygon class="dg-head" points="560,300 555.5,292 564.5,292"/><path class="dg-line" d="M330 192 L362 192 L362 342 L388 342"/><polygon class="dg-head" points="395,342 387,346.5 387,337.5"/><path class="dg-line" d="M725 342 L783 342"/><polygon class="dg-head" points="790,342 782,346.5 782,337.5"/><path class="dg-line" d="M480 384 L480 492 L337 492"/><polygon class="dg-head" points="330,492 338,487.5 338,496.5"/><path class="dg-line" d="M640 384 L640 492 L783 492"/><polygon class="dg-head" points="790,492 782,496.5 782,487.5"/><g class="dg-node"><rect class="dg-box" x="0" y="0" width="330" height="84"/><text class="dg-title" x="165" y="36">Chargers</text><text class="dg-sub" x="165" y="62">5 NOCO GEN5X3, 3 banks each</text></g><g class="dg-node"><rect class="dg-box" x="395" y="0" width="330" height="84"/><text class="dg-title" x="560" y="36">Sensor pods</text><text class="dg-sub" x="560" y="62">INA260 on each charger lead</text></g><g class="dg-node"><rect class="dg-box" x="790" y="0" width="330" height="84"/><text class="dg-title" x="955" y="36">Battery rack</text><text class="dg-sub" x="955" y="62">15 bays in a WCP SuperPit</text></g><g class="dg-node"><rect class="dg-box" x="0" y="150" width="330" height="84"/><text class="dg-title" x="165" y="186">DS3231 clock</text><text class="dg-sub" x="165" y="212">timestamps and outage length</text></g><g class="dg-node"><rect class="dg-box" x="395" y="150" width="330" height="84"/><text class="dg-title" x="560" y="186">TCA9548A mux</text><text class="dg-sub" x="560" y="212">one channel per pod</text></g><g class="dg-node dg-node--hub"><rect class="dg-box" x="395" y="300" width="330" height="84"/><text class="dg-title" x="560" y="336">Arduino Nano</text><text class="dg-sub" x="560" y="362">reads every bay 4 times a second</text></g><g class="dg-node"><rect class="dg-box" x="790" y="300" width="330" height="84"/><text class="dg-title" x="955" y="336">Lightbars</text><text class="dg-sub" x="955" y="362">one NeoPixel stick per bay</text></g><g class="dg-node"><rect class="dg-box" x="0" y="450" width="330" height="84"/><text class="dg-title" x="165" y="486">OpenLog microSD</text><text class="dg-sub" x="165" y="512">a log that needs no laptop</text></g><g class="dg-node"><rect class="dg-box" x="790" y="450" width="330" height="84"/><text class="dg-title" x="955" y="486">Pit laptop, optional</text><text class="dg-sub" x="955" y="512">desktop app over USB</text></g><text class="dg-label" x="362.5" y="32" text-anchor="middle">+ lead</text><text class="dg-label" x="572" y="122" text-anchor="start">I2C</text><text class="dg-label" x="572" y="272" text-anchor="start">I2C</text><text class="dg-label" x="492" y="443" text-anchor="start">serial</text><text class="dg-label" x="652" y="443" text-anchor="start">USB</text></svg>
+  <svg class="diagram__tall" viewBox="-2 -2 364 644" role="img" aria-labelledby="dg-tall-title" style="--dg-title:15px;--dg-sub:13px;--dg-label:12.5px"><title id="dg-tall-title">Gompei Power hardware: the chargers feed the battery rack through sensor pods, which report over I2C through a mux to an Arduino Nano. A clock feeds the Nano, and the Nano drives the lightbars, logs to a microSD card over serial and talks to an optional pit laptop over USB.</title><path class="dg-line" d="M160 38 L193 38"/><polygon class="dg-head" points="200,38 192,42.5 192,33.5"/><path class="dg-line" d="M320 76 L320 113"/><polygon class="dg-head" points="320,120 315.5,112 324.5,112"/><path class="dg-line" d="M230 76 L230 98 L80 98 L80 113"/><polygon class="dg-head" points="80,120 75.5,112 84.5,112"/><path class="dg-line" d="M80 196 L80 353"/><polygon class="dg-head" points="80,360 75.5,352 84.5,352"/><path class="dg-line" d="M280 316 L280 353"/><polygon class="dg-head" points="280,360 275.5,352 284.5,352"/><path class="dg-line" d="M80 418 L80 455"/><polygon class="dg-head" points="80,462 75.5,454 84.5,454"/><path class="dg-line" d="M280 418 L280 455"/><polygon class="dg-head" points="280,462 275.5,454 284.5,454"/><path class="dg-line" d="M180 418 L180 611 L193 611"/><polygon class="dg-head" points="200,611 192,615.5 192,606.5"/><g class="dg-node"><rect class="dg-box" x="0" y="0" width="160" height="76"/><text class="dg-title" x="80" y="25">Chargers</text><text class="dg-sub" x="80" y="45">5 NOCO GEN5X3,</text><text class="dg-sub" x="80" y="61">3 banks each</text></g><g class="dg-node"><rect class="dg-box" x="200" y="0" width="160" height="76"/><text class="dg-title" x="280" y="25">Sensor pods</text><text class="dg-sub" x="280" y="45">INA260 on each</text><text class="dg-sub" x="280" y="61">charger lead</text></g><g class="dg-node"><rect class="dg-box" x="0" y="120" width="160" height="76"/><text class="dg-title" x="80" y="145">TCA9548A mux</text><text class="dg-sub" x="80" y="165">one channel per pod</text></g><g class="dg-node"><rect class="dg-box" x="200" y="120" width="160" height="76"/><text class="dg-title" x="280" y="145">Battery rack</text><text class="dg-sub" x="280" y="165">15 bays in a</text><text class="dg-sub" x="280" y="181">WCP SuperPit</text></g><g class="dg-node"><rect class="dg-box" x="200" y="240" width="160" height="76"/><text class="dg-title" x="280" y="265">DS3231 clock</text><text class="dg-sub" x="280" y="285">timestamps and</text><text class="dg-sub" x="280" y="301">outage length</text></g><g class="dg-node dg-node--hub"><rect class="dg-box" x="0" y="360" width="360" height="58"/><text class="dg-title" x="180" y="385">Arduino Nano</text><text class="dg-sub" x="180" y="405">reads every bay 4 times a second</text></g><g class="dg-node"><rect class="dg-box" x="0" y="462" width="160" height="76"/><text class="dg-title" x="80" y="487">Lightbars</text><text class="dg-sub" x="80" y="507">one NeoPixel stick</text><text class="dg-sub" x="80" y="523">per bay</text></g><g class="dg-node"><rect class="dg-box" x="200" y="462" width="160" height="76"/><text class="dg-title" x="280" y="487">OpenLog microSD</text><text class="dg-sub" x="280" y="507">a log that needs</text><text class="dg-sub" x="280" y="523">no laptop</text></g><g class="dg-node"><rect class="dg-box" x="200" y="582" width="160" height="58"/><text class="dg-title" x="280" y="607">Pit laptop, optional</text><text class="dg-sub" x="280" y="627">desktop app over USB</text></g><text class="dg-label" x="180" y="30" text-anchor="middle">+ lead</text><text class="dg-label" x="155" y="92" text-anchor="middle">I2C</text><text class="dg-label" x="90" y="282" text-anchor="start">I2C</text><text class="dg-label" x="290" y="444" text-anchor="start">serial</text><text class="dg-label" x="172" y="564" text-anchor="end">USB</text></svg>
+  <figcaption>One Arduino Nano reads all fifteen bays and drives their lightbars</figcaption>
+</figure>
 
 <div class="split">
   <div class="split__text">
@@ -84,6 +92,10 @@ summary: "A battery monitor for FRC Team 190's pit. Lightbars on the charging ra
   </div>
 </div>
 
+<h2 id="app">The pit app</h2>
+<p>The app on the pit laptop mirrors the rack. Its Rack screen draws every bay as a card with the same lightbar beside the battery's name, status and readings, under a strip that names the battery to use next.</p>
+<p>TV mode turns the laptop into the pit's main display. The event livestream takes most of the screen. Beside it, a card in our bumper color shows our next match, with its place in the queue in the largest type on the screen. Below that sits the battery to grab, drawn with its lightbar, and a strip under the stream counts the matches until ours.</p>
+
 <h2 id="stickers">Battery patterns and stickers</h2>
 <p>The system knows a battery by the bay it lives in, so a battery has to go back to its own bay. To make that easy, every battery gets its own pattern of red and white lights. While a battery is out, its empty bay shows that pattern, dimmed so it reads as empty.</p>
 <p>Each battery carries a matching sticker, 1 7/8 inches square with just the battery's name and a drawing of its pattern. Whoever brings a battery back from the field matches the sticker to the bar and finds the bay without asking.</p>
@@ -118,6 +130,7 @@ summary: "A battery monitor for FRC Team 190's pit. Lightbars on the charging ra
     <tr><td>Soldering</td><td>The hand-wired sensor pods and the hub's breakout boards</td></tr>
     <tr><td>Component selection</td><td>INA260 current sensors, a TCA9548A I2C mux, a DS3231 clock, an OpenLog microSD logger, WS2812 lightbars and one 5 V supply for all of it</td></tr>
     <tr><td>PCB design</td><td>Two custom boards in KiCad, a three-sensor pod and a hub, in progress</td></tr>
-    <tr><td>Design</td><td>The Gompei Power logo, lightbar states, battery patterns and stickers, and LED panel layouts</td></tr>
+    <tr><td>CAD and 3D printing</td><td>The lightbars, the sensor pod cases and the electronics box</td></tr>
+    <tr><td>Design</td><td>Lightbar states, battery patterns and stickers, and LED panel layouts</td></tr>
   </tbody>
 </table>

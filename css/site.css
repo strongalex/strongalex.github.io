@@ -1111,6 +1111,30 @@ html.js img.is-loading[src] { opacity: 0; animation: img-failsafe .01s 8s forwar
   .prose .collage__row img { flex: none; width: 100%; }
 }
 
+/*
+  Block diagram drawn as inline SVG, so it takes the page's colors in both themes. Each figure
+  carries a wide drawing and a narrower one; phones and tablets get the narrow one.
+*/
+.prose > .split + .diagram { margin-top: clamp(40px, 5vw, 64px); }
+.diagram svg { display: block; width: 100%; height: auto; overflow: visible; }
+.diagram .diagram__tall { display: none; }
+.diagram .dg-box { fill: var(--bg); stroke: var(--rule); stroke-width: 1; }
+.diagram .dg-node--hub .dg-box { fill: var(--ink); stroke: var(--ink); }
+.diagram .dg-title, .diagram .dg-sub { text-anchor: middle; }
+.diagram .dg-title { font-family: var(--font-display); font-size: var(--dg-title); font-weight: 600; fill: var(--ink); }
+.diagram .dg-sub { font-family: var(--font-sans); font-size: var(--dg-sub); fill: var(--ink-2); }
+.diagram .dg-node--hub .dg-title, .diagram .dg-node--hub .dg-sub { fill: var(--bg); }
+.diagram .dg-line { fill: none; stroke: var(--ink-2); stroke-width: 1.25; }
+.diagram .dg-head { fill: var(--ink-2); }
+.diagram .dg-label { font-family: var(--font-sans); font-size: var(--dg-label); font-weight: 500; fill: var(--ink-2); }
+.diagram figcaption { margin-top: 16px; }
+
+@media (max-width: 900px) {
+  .diagram .diagram__wide { display: none; }
+  .diagram .diagram__tall { display: block; max-width: 440px; margin-inline: auto; }
+  .diagram figcaption { text-align: center; }
+}
+
 /* Cards for a page's own sub-pages (each FRC robot, the FSAE pedal box), after its text. */
 .page__children { margin-top: clamp(40px, 6vw, 72px); }
 .prose--tail { margin-top: clamp(24px, 3vw, 36px); }
