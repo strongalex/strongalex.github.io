@@ -541,8 +541,8 @@ html.js img.is-loading[src] { opacity: 0; animation: img-failsafe .01s 8s forwar
 
 .card__media {
   display: flex;
-  align-items: flex-end;
-  justify-content: flex-start;
+  align-items: center;
+  justify-content: center;
   height: 232px;
 }
 
@@ -1026,6 +1026,17 @@ html.js img.is-loading[src] { opacity: 0; animation: img-failsafe .01s 8s forwar
 .prose video.loop:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
 /*
+  A clip narrower than its column sits in the middle. A captioned clip takes its --ratio on the
+  figure (the video inherits it), so the figure is the clip's width and the caption lines up with it.
+*/
+.prose .split__media > video.loop { margin-inline: auto; }
+
+.prose .split__media > figure:has(> video.loop) {
+  width: min(100%, calc(min(78vh, 720px) * var(--ratio, 1)));
+  margin-inline: auto;
+}
+
+/*
   A section with several images or clips gives them the full width instead of a tall column
   beside a short block of text: .split--stack puts the text on top, and each .media-row lays
   its figures side by side at one shared height. Every figure sets --ratio (width / height of
@@ -1041,6 +1052,7 @@ html.js img.is-loading[src] { opacity: 0; animation: img-failsafe .01s 8s forwar
   align-items: flex-start;
   gap: 14px;
   max-width: calc(var(--row-h, 640px) * var(--sum, 3));
+  margin-inline: auto;
 }
 
 .media-row > figure { flex: var(--ratio, 1) 1 0; min-width: 0; margin: 0; }
@@ -1058,7 +1070,7 @@ html.js img.is-loading[src] { opacity: 0; animation: img-failsafe .01s 8s forwar
 
 @media (max-width: 700px) {
   .media-row { flex-direction: column; align-items: stretch; max-width: none; }
-  .media-row > figure { flex: none; width: min(100%, calc(70vh * var(--ratio, 1))); }
+  .media-row > figure { flex: none; width: min(100%, calc(70vh * var(--ratio, 1))); margin-inline: auto; }
 }
 
 .gallery {

@@ -120,8 +120,8 @@ summary: "Our first robot for the 2026 game, REBUILT. It qualified the team for 
     <p>The finished V1 shooter running on Doomspiral, built with the compression and hood angle worked out on the prototype.</p>
   </div>
   <div class="split__media">
-    <figure>
-      <video class="loop" muted loop playsinline controls preload="none" style="--ratio:1.7778" poster="../img/frc/doomspiral/real-shooter.jpg" aria-label="Doomspiral shooting">
+    <figure style="--ratio:1.7778">
+      <video class="loop" muted loop playsinline controls preload="none" poster="../img/frc/doomspiral/real-shooter.jpg" aria-label="Doomspiral shooting">
         <source src="../img/frc/doomspiral/real-shooter.mp4" type="video/mp4">
       </video>
       <figcaption>Doomspiral shooting</figcaption>
