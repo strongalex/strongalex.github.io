@@ -17,11 +17,12 @@ summary: "A self-playing electric guitar that a DJ cues from a controller. A dif
 <div class="split">
   <div class="split__text">
     <h1 class="subtitle">DJ-controlled self-playing guitar</h1>
-    <p class="meta"><em>Team project with Sam Jasmin, Josh Buttrick, and Johnathon Smith</em></p>
+    <p class="meta"><em>HU 3910 Musical Robotics, B-Term 2026</em></p>
 
     <p class="lead">Fret Deck puts a live instrument into a DJ set. The DJ presses a sample pad on a standard controller, and a robot on a real electric guitar plays the phrase.</p>
     <p>A DJ set is mostly prerecorded tracks and someone behind a console. We wanted an acoustic voice the DJ could cue without bringing a second musician on stage, and one the audience could watch work. So nothing is hidden: the pick, the fret sliders, the motors and the electronics are all in view.</p>
     <p>A belt-driven differential moves the pick across the strings and turns it to pluck. Six sliders, one per string, ride along the neck to set each pitch. Stepper motors drive both, and Arduinos turn the controller's MIDI into motion.</p>
+    <p>We built it for HU 3910, Musical Robotics, as a team of four with Sam Jasmin, Josh Buttrick, and Johnathon Smith. I worked on nearly every part of the guitar, from the pick and fret sliders to the electronics.</p>
   </div>
   <div class="split__media">
     <figure>
