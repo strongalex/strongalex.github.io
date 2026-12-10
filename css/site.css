@@ -787,6 +787,7 @@ html.js img.is-loading[src] { opacity: 0; animation: img-failsafe .01s 8s forwar
 .prose table.spec td:not(:first-child) { font-weight: 500; }
 .prose table.spec .num { font-variant-numeric: tabular-nums; white-space: nowrap; }
 .prose table.spec .low { font-weight: 700; }
+.prose table.spec th[scope="row"] { white-space: nowrap; }
 
 @media (max-width: 560px) {
   .prose table.spec .num { white-space: normal; }
@@ -1051,6 +1052,7 @@ html.js img.is-loading[src] { opacity: 0; animation: img-failsafe .01s 8s forwar
   display: flex;
   align-items: flex-start;
   gap: 14px;
+  width: 100%;
   max-width: calc(var(--row-h, 640px) * var(--sum, 3));
   margin-inline: auto;
 }
@@ -1125,6 +1127,7 @@ html.js img.is-loading[src] { opacity: 0; animation: img-failsafe .01s 8s forwar
 .diagram .dg-sub { font-family: var(--font-sans); font-size: var(--dg-sub); fill: var(--ink-2); }
 .diagram .dg-node--hub .dg-title, .diagram .dg-node--hub .dg-sub { fill: var(--bg); }
 .diagram .dg-line { fill: none; stroke: var(--ink-2); stroke-width: 1.25; }
+.diagram .dg-line--dash { stroke-dasharray: 6 5; }
 .diagram .dg-head { fill: var(--ink-2); }
 .diagram .dg-label { font-family: var(--font-sans); font-size: var(--dg-label); font-weight: 500; fill: var(--ink-2); }
 .diagram figcaption { margin-top: 16px; }
