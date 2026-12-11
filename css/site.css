@@ -998,6 +998,7 @@ html.js img.is-loading[src] { opacity: 0; animation: img-failsafe .01s 8s forwar
 /* Images fill the column; tall ones are shown whole on a neutral mat instead of cropped. */
 .prose .split__media > img,
 .prose .split__media > figure > img,
+.prose .split__media > figure > picture > img,
 .prose .split__media > video,
 .prose .split__media > figure > video,
 .prose .split__media > iframe {

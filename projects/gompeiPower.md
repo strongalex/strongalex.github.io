@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/gompei/charging-rack.jpg
+image: img/gompei/battery-rack.jpg
 title: "Gompei Power"
 date: "2026-2027"
 weight: 6
@@ -27,7 +27,7 @@ summary: "A battery monitor for FRC Team 190's pit. Lightbars on the charging ra
   </div>
   <div class="split__media">
     <figure>
-      <img width="1651" height="1239" src="../img/gompei/charging-rack.jpg" alt="Batteries in a red fifteen-bay charging rack inside a pit case, with vertical lightbars glowing green and yellow between the columns of bays">
+      <img width="2000" height="1815" src="../img/gompei/battery-rack.jpg" alt="Fifteen batteries in a red charging rack, most labeled with a hand-written name on red tape, with lightbars glowing mostly green between the columns of bays">
       <figcaption>The charging rack, with a lightbar beside each column of bays</figcaption>
     </figure>
   </div>
@@ -79,6 +79,13 @@ summary: "A battery monitor for FRC Team 190's pit. Lightbars on the charging ra
     <p>The rack also dims itself overnight and plays a crimson celebration across every bar when we win a match.</p>
   </div>
   <div class="split__media">
+    <figure>
+      <picture>
+        <source media="(max-width: 600px)" srcset="../img/gompei/lightbar-legend-tall.webp" width="464" height="670">
+        <img width="828" height="346" src="../img/gompei/lightbar-legend.webp" alt="Seven lightbars, one per state. Charging: a yellow meter with an orange top pixel. Almost full: all red. Full: all green. Use next: green with a blue top pixel. New battery: one white pixel at the bottom. Not charging: all red. Empty bay: a red and white pattern.">
+      </picture>
+      <figcaption>The lightbar states</figcaption>
+    </figure>
     <figure style="--ratio:0.5625">
       <video class="loop" muted loop playsinline controls preload="none" poster="../img/gompei/lightbar-states.jpg" aria-label="A lightbar on the bench rack, its bays changing color">
         <source src="../img/gompei/lightbar-states.mp4" type="video/mp4">
