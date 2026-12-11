@@ -64,7 +64,7 @@ summary: "The second version of our 2025 robot for Reefscape, which advanced far
   <div class="split__text">
     <h2 id="algae-claw">Algae claw</h2>
     <p>The algae claw took many revisions. The main difficulty was how much torque it needed to hold algae reliably. It started with two Kraken X44 motors. We ended with a Kraken X60 powering the rollers and a larger gear ratio for the claw. We also made the claw&rsquo;s &ldquo;C&rdquo; shape deeper, and experimented with different wheels, grip tapes, and stall voltages. An extra roller sits between the wheels on the claw. It is a 1.25-inch tube wrapped in grip tape and isn&rsquo;t in the CAD.</p>
-    <p>Once we started handling algae, the belts began to skip, so we added lots of 3D printed idlers around the pulleys to keep them engaged. In the week leading up to the WPI event, and during it, the claw went through about 10 to 15 physical iterations, including almost three full swaps during the event itself.</p>
+    <p>Once we started handling algae, the belts began to skip, so we added 3D printed idlers around the pulleys to keep them engaged. In the week leading up to the WPI event, and during it, the claw went through about 10 to 15 physical iterations, including almost three full swaps during the event itself.</p>
   </div>
   <div class="split__media">
     <figure style="--ratio:1.411">

@@ -129,7 +129,7 @@ report: "https://drive.google.com/file/d/1NY4Khb5JBtzJENFECw4i1LVWxYvGauaG/view?
       </tbody>
     </table>
     <p>The lowest number is the side load on the pillow blocks in the Coz&minus; direction, at 0.7. That is acceptable because the calculation assumes the pins take none of the load, and only two of the blocks are loaded in that weaker direction.</p>
-    <p>I also compared igus rail sizes by their deflection under 1,000 N per rail. Held by the carrier plate, a 50 mm span, a WS-10 rail has a top-to-bottom factor of safety of 152. Across the 450 mm between the tabs it would be 0.21. With the rails tied to the carrier plate, the strength rating of the pillow blocks sets the size. That is why we went with the heavy-duty stainless steel pillow blocks.</p>
+    <p>I also compared igus rail sizes by their deflection under 1,000 N per rail. Held by the carrier plate over a 50 mm span, a WS-10 rail has a top-to-bottom factor of safety of 152. Across the 450 mm between the tabs it would be 0.21. With the rails tied to the carrier plate, the strength rating of the pillow blocks sets the size. That is why we went with the heavy-duty stainless steel pillow blocks.</p>
     <p>FEA covered the five custom parts. Each study fixed the holes or tube ends that tie a part to the next one and loaded the holes that carry the force. The tab models include a 3 mm fillet weld to the chassis tube. Every part clears yield, and the lowest factor of safety is 2.0, on the fore tabs.</p>
     <table class="spec">
       <thead>

@@ -143,7 +143,7 @@ summary: "A battery monitor for FRC Team 190's pit. Lightbars on the charging ra
 </div>
 
 <h2 id="next">What's next</h2>
-<p>The next step is a second controller for the pit. I've specced an ESP32 that would drive a HUB75 LED matrix with match info and battery status, so the pit has a display that needs no laptop. It would also read our EcoFlow DELTA 3 Max Plus power station over USB, since we use it as a UPS for the pit, and show its charge and whether it is on wall power. FRC rules ban team Wi-Fi networks at events, so everything stays wired. I've prototyped animations for the panel, including a queue countdown, a scrolling Nexus alert and a celebration for wins.</p>
+<p>The next step is a second controller for the pit. I've specced an ESP32 that would drive a HUB75 LED matrix with match info and battery status, so the pit has a display that needs no laptop. It would also read our EcoFlow DELTA 3 Max Plus power station over USB and show its charge and whether it is on wall power. We use the EcoFlow as a UPS for the pit. FRC rules ban team Wi-Fi networks at events, so everything stays wired. I've prototyped animations for the panel, including a queue countdown, a scrolling Nexus alert and a celebration for wins.</p>
 <p>On the hardware side, the loose breakout boards will become two custom PCBs I'm designing in KiCad, my first boards. One is a sensor pod with three INA260 chips and a keyed connector. The other is a hub for the Nano, mux, clock and logger. I also still need to model printed mounts that hold each lightbar on the rack's rails, and to run the whole system through a full event.</p>
 
 <h2 id="tools">Tools and skills</h2>
