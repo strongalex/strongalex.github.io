@@ -20,9 +20,9 @@ summary: "The second version of our 2025 robot for Reefscape, which advanced far
     <p class="meta"><em>2025 season</em></p>
 
     <p class="lead">This robot was designed for the 2025 FRC game, "Reefscape."</p>
-    <p>Its primary goals were to score PVC pipes on elevated posts, launch large kickballs into a net approximately 8 feet high, and climb onto a rectangular "cage." The robot performed at a very high level, advancing far into its division at the world championships. My main contributions were to the scoring and claw subsystem. The robot was originally designed in Onshape.</p>
+    <p>Its primary goals were to score PVC pipes on elevated posts, launch large kickballs into a net approximately 8 feet high, and climb onto a rectangular "cage." The robot performed at a very high level and advanced far into its division at the world championships. My main contributions were to the scoring and claw subsystem. The robot was originally designed in Onshape.</p>
     <p>This is the second version of that season's robot. The first was <a href="frcStackup.html">Stackup</a>.</p>
-    <p>Its main goal was to excel at higher levels of play, using our machining capabilities. It was originally supposed to have more room to be different from Stackup, but time constraints meant we settled on an upgraded version of it.</p>
+    <p>Its main goal was to excel at higher levels of play, and we used our machining capabilities to build it. It was originally supposed to have more room to be different from Stackup, but time constraints meant we settled on an upgraded version of it.</p>
     <p class="links">
       <a href="https://frc190.onshape.com/documents/b6c840749d995b1ac1b29215/w/5eb3125bc19878c175f07023/e/271cc80064eb69c77815f945?configuration=default&renderMode=0&uiState=68ba3b2a2b577176a1982abb">CAD</a>
       <a href="https://www.thebluealliance.com/team/190/2025">TBA</a>
@@ -63,7 +63,7 @@ summary: "The second version of our 2025 robot for Reefscape, which advanced far
 <div class="split">
   <div class="split__text">
     <h2 id="algae-claw">Algae claw</h2>
-    <p>The algae claw took many revisions. The main difficulty was how much torque it needed to hold algae reliably. It started with two Kraken X44 motors. We ended with a Kraken X60 powering the rollers and a larger gear ratio for the claw. We also made the claw&rsquo;s &ldquo;C&rdquo; shape deeper, and experimented with different wheels, grip tapes, and stall voltages. An extra roller sits between the wheels on the claw, a 1.25-inch tube wrapped in grip tape, which isn&rsquo;t in the CAD.</p>
+    <p>The algae claw took many revisions. The main difficulty was how much torque it needed to hold algae reliably. It started with two Kraken X44 motors. We ended with a Kraken X60 powering the rollers and a larger gear ratio for the claw. We also made the claw&rsquo;s &ldquo;C&rdquo; shape deeper, and experimented with different wheels, grip tapes, and stall voltages. An extra roller sits between the wheels on the claw. It is a 1.25-inch tube wrapped in grip tape and isn&rsquo;t in the CAD.</p>
     <p>Once we started handling algae, the belts began to skip, so we added lots of 3D printed idlers around the pulleys to keep them engaged. In the week leading up to the WPI event, and during it, the claw went through about 10 to 15 physical iterations, including almost three full swaps during the event itself.</p>
   </div>
   <div class="split__media">
@@ -77,7 +77,7 @@ summary: "The second version of our 2025 robot for Reefscape, which advanced far
 <div class="split">
   <div class="split__text">
     <h2 id="making-weight">Making weight</h2>
-    <p>Adding the algae claw and the over-the-bumper (OTB) intake meant finding about 10 to 15 lb. Stackup had already been built and weighed, which showed us how much we had to cut. We saved weight on the funnel, the elevator gearbox, and the elevator carriage without giving up strength, and switched to 3/8-inch ThunderHex almost everywhere, which saved some weight at no cost.</p>
+    <p>Adding the algae claw and the over-the-bumper (OTB) intake meant finding about 10 to 15 lb. Stackup had already been built and weighed, which showed us how much we had to cut. We saved weight on the funnel, the elevator gearbox, and the elevator carriage without giving up strength. Switching to 3/8-inch ThunderHex almost everywhere saved a little more at no cost.</p>
     <p>The main risks came from lightening the elevator and the drive tubes. At first only the front and back drive rails were lightened, but we needed more weight, so we pocketed the side rails to partial depth after the robot was put together. We didn&rsquo;t notice any problems until Battle Cry, where the drive rail on the climber side was very slightly bent.</p>
   </div>
   <div class="split__media">

@@ -41,7 +41,7 @@ summary: "The first version of our 2025 robot for Reefscape. My role was lead me
   <div class="split__text">
     <h2 id="end-effector">End effector</h2>
     <p>The end effector had to manipulate coral onto the reef while keeping its weight and its degrees of freedom to a minimum.</p>
-    <p>The goal was to score on all four levels without adding another degree of freedom. The key was getting the coral to flip up onto the vertical L4 posts, and the position of the wheels is what let us tune that.</p>
+    <p>The goal was to score on all four levels without adding another degree of freedom. The hard part was getting the coral to flip up onto the vertical L4 posts. The position of the wheels is what let us tune that.</p>
     <p>Coral reaches the end effector through a funnel. Belts guide it, and the funnel closes to secure it when the robot moves in and out of the station quickly. We already needed that degree of freedom to move the funnel out of the way for the climb, so we used it to help with intake too. A static stopper bar keeps the coral from traveling too far out of the end effector while it intakes from the funnel.</p>
   </div>
   <div class="split__media">
@@ -55,7 +55,7 @@ summary: "The first version of our 2025 robot for Reefscape. My role was lead me
 <div class="split split--stack">
   <div class="split__text">
     <h2 id="prototyping">Prototyping</h2>
-    <p>We went through many iterations, focused on iterating quickly, and tried to learn as much as possible from each one. We recorded results so the findings were objective.</p>
+    <p>We iterated quickly and tried to learn as much as possible from each version. We recorded results so the findings were objective.</p>
     <p>We built two prototypes, one with the wheels vertical and one with the wheels horizontal, which we called the X-wing. Both had movable wheels, so we could adjust the wheel position and the compression.</p>
   </div>
   <div class="split__media">
@@ -119,7 +119,7 @@ summary: "The first version of our 2025 robot for Reefscape. My role was lead me
 <div class="split split--stack">
   <div class="split__text">
     <h2 id="manufacturing">Manufacturing</h2>
-    <p>We have a well-equipped, recently built shop, and made the parts there with:</p>
+    <p>We made the parts in our own shop, which was recently built and is well equipped. It has these machines.</p>
     <ul>
       <li>A Haas VF-4SS CNC mill</li>
       <li>A Bridgeport mill</li>
@@ -152,8 +152,8 @@ summary: "The first version of our 2025 robot for Reefscape. My role was lead me
 <div class="split">
   <div class="split__text">
     <h2 id="assembly">Assembly and implementation</h2>
-    <p>Final assembly had to be organized, and we checked quality as it went together: Loctite, spacers, and accuracy.</p>
-    <p>Putting the end effector on the robot meant double-checking clearance, optimizing weight, and integrating it with the rest of the robot.</p>
+    <p>We kept final assembly organized and checked the Loctite, spacers, and accuracy as it went together.</p>
+    <p>Putting the end effector on the robot meant double-checking clearance and cutting weight where we could.</p>
   </div>
   <div class="split__media">
     <figure>

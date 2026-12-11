@@ -59,13 +59,13 @@ summary: "Our first robot for the 2026 game, REBUILT. It qualified the team for 
 <div class="split split--stack">
   <div class="split__text">
     <h2 id="custom-prototype">Custom prototype</h2>
-    <p>The custom prototype had three adjustments:</p>
+    <p>The custom prototype had three adjustments.</p>
     <ul>
       <li>An adjustable hood angle</li>
       <li>An optional divider</li>
       <li>Adjustable compression, set by changing the back piece</li>
     </ul>
-    <p>It was built mainly from CNC-cut plywood and 3D printed parts so we could iterate quickly. We used it to inform the amount of compression and the hood angle the real version needed.</p>
+    <p>It was built mainly from CNC-cut plywood and 3D printed parts so we could iterate quickly. We used it to choose the compression and hood angle for the final version.</p>
   </div>
   <div class="split__media">
     <div class="media-row" style="--sum:2.3838;--row-h:420px">
@@ -116,7 +116,7 @@ summary: "Our first robot for the 2026 game, REBUILT. It qualified the team for 
 
 <div class="split">
   <div class="split__text">
-    <h2>The real shooter</h2>
+    <h2>The final shooter</h2>
     <p>The finished V1 shooter running on Doomspiral, built with the compression and hood angle worked out on the prototype.</p>
   </div>
   <div class="split__media">

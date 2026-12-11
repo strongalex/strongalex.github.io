@@ -13,7 +13,7 @@ labels:
   - CNC Machining
   - SOLIDWORKS
   - FEA
-summary: "A compact, lightweight redesign of the EV27 pedal box that meets the rules and is easy to adjust, including the pedal slide that was the main part of my work."
+summary: "A smaller, lighter redesign of the EV27 pedal box that is easier to adjust. The pedal slide was the main part of my work."
 # Full report button (shown at the end of the page). Use a file in this site (for example
 # img/fsae/report.pdf) or a full link, as here. Leave empty to hide the button.
 report: "https://drive.google.com/file/d/1NY4Khb5JBtzJENFECw4i1LVWxYvGauaG/view?usp=sharing"
@@ -40,7 +40,7 @@ report: "https://drive.google.com/file/d/1NY4Khb5JBtzJENFECw4i1LVWxYvGauaG/view?
 </div>
 
 <h2>Choosing a design</h2>
-<p>I started by collecting the rules that apply, from the FSAE and Formula Hybrid + Electric 2027 rule sets, and adding requirements of our own. These shaped the design the most:</p>
+<p>I started by collecting the rules that apply, from the FSAE and Formula Hybrid + Electric 2027 rule sets, and adding requirements of our own. These shaped the design the most.</p>
 <table class="spec">
   <thead>
     <tr><th>Requirement</th><th>Target</th></tr>
@@ -55,13 +55,13 @@ report: "https://drive.google.com/file/d/1NY4Khb5JBtzJENFECw4i1LVWxYvGauaG/view?
     <tr><td>Treat every brake fastener as critical</td><td>Grade 5, 8.8, or AN, with positive locking</td></tr>
   </tbody>
 </table>
-<p>From there I researched ten potential archetypes, including the dovetail rail design on Moonshine. I ruled out a lathe-tailstock-style clamp, a lead screw, and independent left and right pedals because of complexity, packaging, or the lack of a positive lock. The design I picked is close to the existing one, with a few key changes.</p>
+<p>From there I researched ten potential archetypes, including the dovetail rail design on Moonshine. I ruled out a lathe-tailstock-style clamp, a lead screw, and independent left and right pedals because of complexity, packaging, or the lack of a positive lock. The design I picked is close to the existing one, with a few changes.</p>
 
 <div class="split">
   <div class="split__text">
     <h2>How the slide works</h2>
     <p>Four steel tabs are welded to the chassis tubes, and a carrier plate bolts to the tabs. Two igus WS-10 rails mount to the carrier plate, and four stainless steel pillow blocks ride on them. The pedal assembly bolts to a carriage plate on top of the pillow blocks.</p>
-    <p>The carrier plate is the biggest change from Moonshine. It lets the pedal box be assembled and checked for binding outside the car, it keeps the pin holes out of the rails, and it means the rails don't depend on precisely placed tabs.</p>
+    <p>The carrier plate is the biggest change from Moonshine. It lets the pedal box be assembled and checked for binding outside the car. It also keeps the pin holes out of the rails, and the rails no longer depend on precisely placed tabs.</p>
     <p>The fore tabs are 1 x 1 inch steel box tube with 1/8-inch walls, and the aft tabs are 1/8-inch steel plate. The carrier and carriage plates are 1/4-inch 6061-T6 aluminum, and the rails mount to the carrier plate with eight #10-32 bolts and nylock nuts.</p>
   </div>
   <div class="split__media">
@@ -80,7 +80,7 @@ report: "https://drive.google.com/file/d/1NY4Khb5JBtzJENFECw4i1LVWxYvGauaG/view?
   <div class="split__text">
     <h2>Carriage and pins</h2>
     <p>The carriage is the carriage plate, two pin blocks, and the four pillow blocks, with the pedal assembly mounted on top. A slot in the carriage plate works as a handle for pushing it along the rails.</p>
-    <p>The pin blocks sit on either side of the carriage and reach around the carrier plate, which puts each pin in double shear and makes it less likely to bind. The pins are 5/16-inch L-handle quick-release pins, thicker than Moonshine's and oversized for the job so they last, and the pin blocks are machined from 6061-T6 aluminum billet.</p>
+    <p>The pin blocks sit on either side of the carriage and reach around the carrier plate, which puts each pin in double shear and makes it less likely to bind. The pins are 5/16-inch L-handle quick-release pins. They are thicker than Moonshine's and oversized for the job so they last. The pin blocks are machined from 6061-T6 aluminum billet.</p>
   </div>
   <div class="split__media">
     <figure>
@@ -97,9 +97,9 @@ report: "https://drive.google.com/file/d/1NY4Khb5JBtzJENFECw4i1LVWxYvGauaG/view?
 <div class="split">
   <div class="split__text">
     <h2>Working with igus</h2>
-    <p>One key change from Moonshine was moving from custom rails to igus rails. We set up a meeting with igus over email, and they sent a free set of rail samples to test.</p>
-    <p>The pillow blocks run on self-lubricating polymer liners, so the slide needs no grease and doesn't pick up dirt and debris from drivers' shoes. The liners also tolerate small misalignments and contamination that would make a ball bearing carriage bind or skip, which keeps the adjustment smooth. The rails are hard anodized aluminum to keep the weight down, and the pillow blocks are stainless steel so they resist corrosion in the wet.</p>
-    <p>Being off the shelf, the system comes with published load ratings: 3,800 N in lift-off and compression, and lower ratings in the Coz&minus; direction. igus sponsored the rails and pillow blocks, which cut the cost of the slide by about $228.</p>
+    <p>Another change from Moonshine was moving from custom rails to igus rails. We set up a meeting with igus over email, and they sent a free set of rail samples to test.</p>
+    <p>The pillow blocks run on self-lubricating polymer liners, so the slide needs no grease and doesn't pick up dirt and debris from drivers' shoes. The liners also tolerate small misalignments and contamination that would make a ball bearing carriage bind or skip, so the adjustment stays smooth. The rails are hard anodized aluminum to keep the weight down, and the pillow blocks are stainless steel so they resist corrosion in the wet.</p>
+    <p>Because the system is off the shelf, it has published load ratings. They are 3,800 N in lift-off and compression and lower in the Coz&minus; direction. igus sponsored the rails and pillow blocks, which cut the cost of the slide by about $228.</p>
   </div>
   <div class="split__media">
     <figure>
@@ -116,7 +116,7 @@ report: "https://drive.google.com/file/d/1NY4Khb5JBtzJENFECw4i1LVWxYvGauaG/view?
 <div class="split">
   <div class="split__text">
     <h2>Checking the design</h2>
-    <p>I checked the slide against the 2,000 N brake pedal load, with hand calculations first and then FEA. The hand calculations covered the igus pillow blocks in the worst case, which is yaw on the carriage from pushing on either pedal:</p>
+    <p>I checked the slide against the 2,000 N brake pedal load, with hand calculations first and then FEA. The hand calculations covered the igus pillow blocks in the worst case, which is yaw on the carriage from pushing on either pedal.</p>
     <table class="spec">
       <thead>
         <tr><th>Load case</th><th>Rated</th><th>Experienced</th><th>Factor of safety</th></tr>
@@ -129,8 +129,8 @@ report: "https://drive.google.com/file/d/1NY4Khb5JBtzJENFECw4i1LVWxYvGauaG/view?
       </tbody>
     </table>
     <p>The lowest number is the side load on the pillow blocks in the Coz&minus; direction, at 0.7. That is acceptable because the calculation assumes the pins take none of the load, and only two of the blocks are loaded in that weaker direction.</p>
-    <p>I also compared igus rail sizes by their deflection under 1,000 N per rail. Held by the carrier plate, a 50 mm span, a WS-10 rail has a top-to-bottom factor of safety of 152. Across the 450 mm between the tabs it would be 0.21. With the rails tied to the carrier plate, the strength rating of the pillow blocks is what sets the size, which is why we went with the heavy-duty stainless steel pillow blocks.</p>
-    <p>FEA covered the five custom parts. Each study fixed the holes or tube ends that tie a part to the next one and loaded the holes that carry the force, and the tab models include a 3 mm fillet weld to the chassis tube. Every part clears yield, and the lowest factor of safety is 2.0, on the fore tabs.</p>
+    <p>I also compared igus rail sizes by their deflection under 1,000 N per rail. Held by the carrier plate, a 50 mm span, a WS-10 rail has a top-to-bottom factor of safety of 152. Across the 450 mm between the tabs it would be 0.21. With the rails tied to the carrier plate, the strength rating of the pillow blocks sets the size. That is why we went with the heavy-duty stainless steel pillow blocks.</p>
+    <p>FEA covered the five custom parts. Each study fixed the holes or tube ends that tie a part to the next one and loaded the holes that carry the force. The tab models include a 3 mm fillet weld to the chassis tube. Every part clears yield, and the lowest factor of safety is 2.0, on the fore tabs.</p>
     <table class="spec">
       <thead>
         <tr><th>Part</th><th>Load</th><th>Max displacement</th><th>Min. factor of safety</th></tr>
@@ -148,23 +148,23 @@ report: "https://drive.google.com/file/d/1NY4Khb5JBtzJENFECw4i1LVWxYvGauaG/view?
     <div class="gallery gallery--stack">
       <figure>
         <img width="1236" height="625" src="../img/fsae/fea-carriage-plate.jpg" alt="FEA factor of safety plot of the carriage plate">
-        <figcaption>Carriage plate: minimum factor of safety 11</figcaption>
+        <figcaption>Carriage plate, minimum factor of safety 11</figcaption>
       </figure>
       <figure>
         <img width="938" height="460" src="../img/fsae/fea-pin-block.jpg" alt="FEA factor of safety plot of a pin block">
-        <figcaption>Pin block: 8.8</figcaption>
+        <figcaption>Pin block, 8.8</figcaption>
       </figure>
       <figure>
         <img width="1271" height="746" src="../img/fsae/fea-carrier-plate.jpg" alt="FEA factor of safety plot of the carrier plate">
-        <figcaption>Carrier plate: 3.8</figcaption>
+        <figcaption>Carrier plate, 3.8</figcaption>
       </figure>
       <figure>
         <img width="891" height="622" src="../img/fsae/fea-fore-tab.jpg" alt="FEA factor of safety plot of a fore tab with its weld">
-        <figcaption>Fore tab: 2.0</figcaption>
+        <figcaption>Fore tab, 2.0</figcaption>
       </figure>
       <figure>
         <img width="1066" height="599" src="../img/fsae/fea-aft-tab.jpg" alt="FEA factor of safety plot of an aft tab with its weld">
-        <figcaption>Aft tab: 3.8</figcaption>
+        <figcaption>Aft tab, 3.8</figcaption>
       </figure>
     </div>
   </div>
@@ -218,4 +218,4 @@ report: "https://drive.google.com/file/d/1NY4Khb5JBtzJENFECw4i1LVWxYvGauaG/view?
 <h2>The rest of the pedal box</h2>
 <p>Around the slide, the team worked out the pedals and brake hardware. Moonshine's drivers liked the gas pedal but wanted a stiffer brake pedal, so EV27's brake pedal ratio dropped from 4.3 to 4.04. The rules require two springs on the accelerator where Moonshine had one gas strut, so the accelerator ratio went from 2.32 to 4.61 to keep the same feel.</p>
 <p>Tilton 78-series master cylinders (7/10-inch front, 15/16-inch rear) and a Tilton 900-series balance bar, with ISR calipers, are sized to hit a 65% brake bias. The pedal footprint came down by 0.33 inch so that a 95th-percentile male still fits behind EV27's shorter nose. FEA at 2,000 N gave minimum factors of safety of 5.42 on the brake pedal, 4.2 on the accelerator pedal, and 3.9 on the accelerator hard stop.</p>
-<p>The result is a compact, lightweight pedal box that meets the rules and is easy to adjust. Manufacturing started in B-term.</p>
+<p>Manufacturing started in B-term.</p>

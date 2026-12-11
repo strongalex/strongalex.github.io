@@ -149,7 +149,7 @@
       "endDate": "2024-08-01",
       "summary": "",
       "highlights": [
-        "Worked within a team of various disciplines to design example content to best teach basic robotics principles.",
+        "Worked with a team from several disciplines to design example content that teaches basic robotics principles.",
         "Developed mechanical lessons for an adaptable middle school robotics curriculum built around an existing kit of parts."
       ]
     },
@@ -186,7 +186,7 @@
       "endDate": "2023-08-01",
       "summary": "",
       "highlights": [
-        "Developed an Angular-based website to efficiently process and display scouting data, improving data accessibility for the team.",
+        "Built an Angular website that processes and displays the team's scouting data.",
         "Worked with teams from around the world to develop effective competition strategies.",
         "Used SOLIDWORKS to design a competitive robot with a 3 DoF arm."
       ]
@@ -208,30 +208,30 @@
   ],
   "projects": [
     {
-      "name": "RBE 3000s - Manipulation, Autonomous Navigation, and Robotics Software Design",
+      "name": "RBE 3000s: Manipulation, Autonomous Navigation, and Robotics Software Design",
       "startDate": "2026-01-01",
       "endDate": "2026-05-01",
-      "description": "Three junior-year robotics courses: RBE 3001 (Manipulation), RBE 3002 (Unified Robotics IV), and RBE 300x (Software Design for Robotics).",
+      "description": "Three junior-year robotics courses, RBE 3001 (Manipulation), RBE 3002 (Unified Robotics IV), and RBE 300x (Software Design for Robotics).",
       "highlights": [
         "RBE 3001: Derived and implemented full forward/inverse kinematics (DH parameterization) and a velocity Jacobian for a 4-DOF manipulator (OpenManipulator-X) in MATLAB, validated against a custom interactive 3D model built in Desmos.",
         "RBE 3001: Built a computer vision pick-and-place pipeline with intrinsic/extrinsic camera calibration, color segmentation, centroid detection, and a geometric height-correction model to autonomously sort colored spheres into bins.",
-        "RBE 3002: Implemented a custom ROS 2 navigation stack on a TurtleBot3 - A* planning over an inflated C-space costmap with risk-weighted costing, frontier-based SLAM exploration, a vector pursuit controller, and particle-filter re-localization to solve the kidnapping problem.",
+        "RBE 3002: Implemented a custom ROS 2 navigation stack on a TurtleBot3, with A* planning over an inflated C-space costmap with risk-weighted costing, frontier-based SLAM exploration, a vector pursuit controller, and particle-filter re-localization to solve the kidnapping problem.",
         "RBE 300x: Built a robotics middleware from scratch in Python, implementing publish-subscribe and request-reply patterns, then used them in a layered warehouse-delivery architecture combining a Behavior Tree for mission control, a Finite State Machine for navigation, and a Dispatcher node for task assignment."
       ]
     },
     {
-      "name": "IQP - Honolulu Bike Share Network Optimization",
+      "name": "IQP: Honolulu Bike Share Network Optimization",
       "startDate": "2025-08-01",
       "endDate": "2025-12-01",
       "description": "Interactive Qualifying Project with Secure Bike Share in Honolulu, HI.",
       "highlights": [
         "Built ArcGIS Pro suitability models layering census, transit, and bike-lane data to identify expansion sites, paired with a ridership-weighted station ranking to flag relocation candidates for the system operator.",
-        "Designed a demographically conditioned user survey distributed through the operator's 20,000-person mailing list under IRB approval, analyzing 233 responses to isolate infrastructure quality and bike supply as the dominant barriers to ridership.",
-        "Authored the team's final technical report and client-facing improvement plan, including a matched control-group methodology for measuring the effect of QR way-finding signage on bus-to-bike transfers."
+        "Designed a demographically conditioned user survey distributed through the operator's 20,000-person mailing list under IRB approval and analyzed its 233 responses, which pointed to infrastructure and bike supply as the main barriers to ridership.",
+        "Wrote the team's final technical report and client-facing improvement plan, including a matched control-group methodology for measuring the effect of QR way-finding signage on bus-to-bike transfers."
       ]
     },
     {
-      "name": "RBE 2000s - Sensors and Actuators",
+      "name": "RBE 2000s: Sensors and Actuators",
       "startDate": "2024-08-01",
       "endDate": "2024-10-01",
       "description": "Embedded control, actuation, and structural analysis coursework.",
@@ -243,17 +243,17 @@
       ]
     },
     {
-      "name": "ES 3011 - Novel Car Control Project",
+      "name": "ES 3011: Novel Car Control Project",
       "startDate": "2024-10-01",
       "endDate": "2024-12-01",
       "description": "Applied classical control theory to a custom-bodied payload-carrying vehicle.",
       "highlights": [
         "Tuned PID parameters to carry a stack of 6 blocks through straight-line and 90-degree turn courses.",
-        "Designed the custom vehicle body, streamlining electronics mounting for the design bonus."
+        "Designed the custom vehicle body and tidied up the electronics mounting for the design bonus."
       ]
     },
     {
-      "name": "RBE 1001 - Autonomous Fruit Picking Robot",
+      "name": "RBE 1001: Autonomous Fruit Picking Robot",
       "startDate": "2024-01-01",
       "endDate": "2024-03-01",
       "description": "Collaborated with a team to create a small autonomous robot to collect and deliver 3D printed 'fruit'.",

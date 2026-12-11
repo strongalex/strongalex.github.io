@@ -39,7 +39,7 @@ summary: "A battery monitor for FRC Team 190's pit. Lightbars on the charging ra
     <p>The NOCO chargers have no data output, so the monitor measures each charger lead directly. An INA260 sensor sits in the positive wire between each charger bank and its battery and reports charge current and battery voltage. The monitor never controls charging. If it loses power, every battery keeps charging normally.</p>
     <p>For now the parts are off-the-shelf boards. An Arduino Nano reads the sensors, keeps time with a DS3231 clock, writes a log to an OpenLog microSD card and drives a NeoPixel stick on each bay. One 5 V supply powers the hub and all the lights.</p>
     <p>I modeled and 3D printed the lightbars, the sensor pod cases and the electronics box that holds the hub.</p>
-    <p>The INA260 only offers four I2C addresses, so each charger gets a pod of three sensors on its own channel of a TCA9548A mux.</p>
+    <p>The INA260 has only four I2C addresses, so each charger gets a pod of three sensors on its own channel of a TCA9548A mux.</p>
   </div>
   <div class="split__media">
     <figure>
@@ -58,7 +58,7 @@ summary: "A battery monitor for FRC Team 190's pit. Lightbars on the charging ra
 <div class="split">
   <div class="split__text">
     <h2 id="lightbars">Reading the rack at a glance</h2>
-    <p>Each bay has an eight-pixel lightbar. The chargers have no data output, so the monitor works out the charge phase from current and voltage alone.</p>
+    <p>Each bay has an eight-pixel lightbar. The monitor works out each battery's charge phase from current and voltage alone.</p>
     <table class="spec">
       <thead>
         <tr><th>What the bar shows</th><th>What it means</th></tr>
@@ -131,7 +131,7 @@ summary: "A battery monitor for FRC Team 190's pit. Lightbars on the charging ra
     <h2 id="debugging">Debugging the sensor bus</h2>
     <p>The hardest problem so far was the I2C bus. On the bench, sensor pods would drop out at random. Sometimes plugging in a single pod stopped the whole bus from answering. A scan could see the sensors while the monitor still marked their bays as faults, and the bars didn't match what the app showed.</p>
     <p>I traced it to loose contacts in the hand-wired pods. Reseating one channel fixed it, and taking another pod apart and checking that each board saw 5 V brought it back too. A pod with a bad connection could hold the data line low and take every other pod down with it.</p>
-    <p>The real fix is custom boards. Until then, the firmware rides through brief glitches and keeps a pod that is holding the bus off it while the others carry on.</p>
+    <p>The lasting fix is custom boards. Until then, the firmware rides through brief glitches and keeps a pod that is holding the bus off it while the others carry on.</p>
     <p>A second bug came from the SD logger. Its baud rate kept resetting itself, which turned the log into garbage. The OpenLog does an emergency reset to its default 9600 baud when its receive line sits low at power-up, which can happen while the Nano is still starting. Running the link at 9600 and turning the emergency reset off in the logger's config file fixed it.</p>
   </div>
   <div class="split__media">
