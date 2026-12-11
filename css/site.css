@@ -998,7 +998,6 @@ html.js img.is-loading[src] { opacity: 0; animation: img-failsafe .01s 8s forwar
 /* Images fill the column; tall ones are shown whole on a neutral mat instead of cropped. */
 .prose .split__media > img,
 .prose .split__media > figure > img,
-.prose .split__media > figure > picture > img,
 .prose .split__media > video,
 .prose .split__media > figure > video,
 .prose .split__media > iframe {
@@ -1036,6 +1035,17 @@ html.js img.is-loading[src] { opacity: 0; animation: img-failsafe .01s 8s forwar
 .prose .split__media > figure:has(> video.loop) {
   width: min(100%, calc(min(78vh, 720px) * var(--ratio, 1)));
   margin-inline: auto;
+}
+
+/*
+  A clip cut two ways, like .diagram: the tall cut takes the wide one's place on phones. The
+  hidden one never comes on screen, so it never loads.
+*/
+.prose .split__media video.loop--tall { display: none; margin-inline: auto; }
+
+@media (max-width: 600px) {
+  .prose .split__media video.loop--wide { display: none; }
+  .prose .split__media video.loop--tall { display: block; }
 }
 
 /*

@@ -79,11 +79,13 @@ summary: "A battery monitor for FRC Team 190's pit. Lightbars on the charging ra
     <p>The rack also dims itself overnight and plays a crimson celebration across every bar when we win a match.</p>
   </div>
   <div class="split__media">
-    <figure>
-      <picture>
-        <source media="(max-width: 600px)" srcset="../img/gompei/lightbar-legend-tall.webp" width="464" height="670">
-        <img width="828" height="346" src="../img/gompei/lightbar-legend.webp" alt="Seven lightbars, one per state. Charging: a yellow meter with an orange top pixel. Almost full: all red. Full: all green. Use next: green with a blue top pixel. New battery: one white pixel at the bottom. Not charging: all red. Empty bay: a red and white pattern.">
-      </picture>
+    <figure style="--ratio:2.3931">
+      <video class="loop loop--wide" muted loop playsinline controls preload="none" poster="../img/gompei/lightbar-legend.jpg" aria-label="Seven lightbars cycling through their states: charging, almost full, full, use next, new battery, not charging and empty bay">
+        <source src="../img/gompei/lightbar-legend.mp4" type="video/mp4">
+      </video>
+      <video class="loop loop--tall" style="--ratio:0.6925" muted loop playsinline controls preload="none" poster="../img/gompei/lightbar-legend-tall.jpg" aria-label="Seven lightbars cycling through their states: charging, almost full, full, use next, new battery, not charging and empty bay">
+        <source src="../img/gompei/lightbar-legend-tall.mp4" type="video/mp4">
+      </video>
       <figcaption>The lightbar states</figcaption>
     </figure>
     <figure style="--ratio:0.5625">
