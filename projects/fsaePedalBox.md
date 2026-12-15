@@ -100,6 +100,7 @@ report: "https://drive.google.com/file/d/1NY4Khb5JBtzJENFECw4i1LVWxYvGauaG/view?
     <p>Another change from Moonshine was moving from custom rails to igus rails. We set up a meeting with igus over email, and they sent a free set of rail samples to test.</p>
     <p>The pillow blocks run on self-lubricating polymer liners, so the slide needs no grease and doesn't pick up dirt and debris from drivers' shoes. The liners also tolerate small misalignments and contamination that would make a ball bearing carriage bind or skip, so the adjustment stays smooth. The rails are hard anodized aluminum to keep the weight down, and the pillow blocks are stainless steel so they resist corrosion in the wet.</p>
     <p>Because the system is off the shelf, it has published load ratings. They are 3,800 N in lift-off and compression and lower in the Coz&minus; direction. igus sponsored the rails and pillow blocks, which cut the cost of the slide by about $228.</p>
+    <p>We ordered the rails and pillow blocks from igus at the start of B-term. The order included a floating version of the stainless steel pillow blocks, which our igus contact found for us. Over the break between A-term and B-term we presented our critical design review to igus, and they had no major changes for us.</p>
   </div>
   <div class="split__media">
     <figure>
@@ -173,7 +174,8 @@ report: "https://drive.google.com/file/d/1NY4Khb5JBtzJENFECw4i1LVWxYvGauaG/view?
 <div class="split split--stack">
   <div class="split__text">
     <h2 id="manufacturing">Manufacturing</h2>
-    <p>I machined the pin blocks on a Haas VF-4SS CNC mill from 6061-T6 aluminum billet. These photos and the video follow some of that work, from raw stock to finished pin blocks.</p>
+    <p>In B-term we made the pedal slide. The 6061 billet came from Peterson Steel, and the plate stock and hardware came from McMaster-Carr.</p>
+    <p>I machined the pin blocks on a Haas VF-4SS CNC mill from 6061-T6 aluminum billet. Each one took five operations, and the third bored the pin holes to size for a good fit on the pins. These photos and the video follow some of that work, from raw stock to finished pin blocks.</p>
   </div>
   <div class="split__media">
     <div class="media-row" style="--sum:2.6667">
@@ -215,7 +217,59 @@ report: "https://drive.google.com/file/d/1NY4Khb5JBtzJENFECw4i1LVWxYvGauaG/view?
   </div>
 </div>
 
-<h2>The rest of the pedal box</h2>
-<p>Around the slide, the team worked out the pedals and brake hardware. Moonshine's drivers liked the gas pedal but wanted a stiffer brake pedal, so EV27's brake pedal ratio dropped from 4.3 to 4.04. The rules require two springs on the accelerator where Moonshine had one gas strut, so the accelerator ratio went from 2.32 to 4.61 to keep the same feel.</p>
-<p>Tilton 78-series master cylinders (7/10-inch front, 15/16-inch rear) and a Tilton 900-series balance bar, with ISR calipers, are sized to hit a 65% brake bias. The pedal footprint came down by 0.33 inch so that a 95th-percentile male still fits behind EV27's shorter nose. FEA at 2,000 N gave minimum factors of safety of 5.42 on the brake pedal, 4.2 on the accelerator pedal, and 3.9 on the accelerator hard stop.</p>
-<p>Manufacturing started in B-term.</p>
+<div class="split split--stack">
+  <div class="split__text">
+    <h2>Rails and plates</h2>
+    <p>We machined the three rails ourselves. Pre-drilled rails from igus would have left the hole tolerances out of our control. Each rail took one operation to face the sides and counterbore the bolt holes, and all three took about 30 minutes of machine time.</p>
+    <p>The carrier and carriage plates needed tight tolerances and 3D features, so we wanted them on the Haas. Fixturing them and cutting the outer contour there would have been hard with our setup. We cut the blanks on the ShopSabre CNC router instead, then moved them to the Haas for the 3D features and final hole sizes. The carriage plate took one ShopSabre operation and two on the Haas, one for each side. The carrier plate took one of each. Since A-term, the carriage plate has also gained mounting holes for the electrical system.</p>
+    <p>After the first assembly it was hard to get all four pins in at once. We slotted the pin holes in the carrier plate to fix this. The pin block geometry let us slot them across the direction of travel without adding slop along it. Re-tramming the plate on the Haas for this took extra time.</p>
+  </div>
+  <div class="split__media">
+    <div class="media-row" style="--sum:2.6652">
+      <figure style="--ratio:1.3326">
+        <img width="1214" height="911" src="../img/fsae/manufacturing/carriage-shopsabre.jpg" alt="Aluminum plate being cut on a CNC router bed">
+        <figcaption>Carriage plate blank on the ShopSabre</figcaption>
+      </figure>
+      <figure style="--ratio:1.3326">
+        <img width="1214" height="911" src="../img/fsae/manufacturing/carriage-finished.jpg" alt="Finished aluminum carriage plate with its handle slot and pocketed underside">
+        <figcaption>Finished carriage plate</figcaption>
+      </figure>
+    </div>
+    <div class="media-row" style="--sum:2.6647">
+      <figure style="--ratio:1.3326">
+        <img width="1214" height="911" src="../img/fsae/manufacturing/carrier-finished.jpg" alt="Finished aluminum carrier plate with triangular lightening pockets">
+        <figcaption>Finished carrier plate</figcaption>
+      </figure>
+      <figure style="--ratio:1.3321">
+        <img width="1400" height="1051" src="../img/fsae/manufacturing/carrier-slot.jpg" alt="Carrier plate on the Haas mill bed while its pin holes are slotted">
+        <figcaption>Slotting the carrier plate pin holes</figcaption>
+      </figure>
+    </div>
+  </div>
+</div>
+
+<div class="split">
+  <div class="split__text">
+    <h2>Assembling the slide</h2>
+    <p>The order of assembly mattered. The right order made the pins easier to insert and let the slide travel more freely. This is the order we used.</p>
+    <ol>
+      <li>Leave the slotted pin block and the rails loose.</li>
+      <li>Pin the carriage in the close position.</li>
+      <li>Tighten the close rail bolts.</li>
+      <li>Move the carriage to the far position and insert the pins.</li>
+      <li>Tighten the far rail bolts.</li>
+      <li>Tighten the pin block bolts.</li>
+    </ol>
+    <p>The slide moves freely, and the pins are easy to remove and install. It still meets every requirement we set at the start of the project. All that is left on the slide is the tabs and safety wire holes in the bolts.</p>
+  </div>
+  <div class="split__media">
+    <figure>
+      <img width="1400" height="1129" src="../img/fsae/manufacturing/slide-far.jpg" alt="Assembled pedal slide with the carriage at the far end of the rails">
+      <figcaption>The finished pedal slide, far position</figcaption>
+    </figure>
+    <figure>
+      <img width="1400" height="1046" src="../img/fsae/manufacturing/slide-close.jpg" alt="Assembled pedal slide with the carriage at the close end of the rails">
+      <figcaption>Close position</figcaption>
+    </figure>
+  </div>
+</div>

@@ -23,7 +23,7 @@ report: "https://drive.google.com/file/d/1NY4Khb5JBtzJENFECw4i1LVWxYvGauaG/view?
     <p class="meta"><em>2026-2027 season</em></p>
 
     <p class="lead">Formula SAE is an intercollegiate competition where student teams design, build, and race a formula-style car. WPI's team runs a full season, from concept through fabrication to competition.</p>
-    <p>I am working on design and manufacturing this year. The pedal box for EV27, Goat Fast Racing's new car, is the first project I am working on, and more will follow. Most of my work on it has been on the pedal slide. That is the rails, carriage, and mounts that let the pedals move to fit each driver.</p>
+    <p>I am working on design and manufacturing this year, on two parts of EV27, Goat Fast Racing's new car. On the pedal box, most of my work has been on the pedal slide. That is the rails, carriage, and mounts that let the pedals move to fit each driver. The other is the GLV box, the enclosure for the car's low voltage electronics.</p>
   </div>
   <div class="split__media">
     <img width="1400" height="787" src="../img/fsae/fsae2026-web.jpg" alt="WPI Formula SAE car running at a test session on campus">
