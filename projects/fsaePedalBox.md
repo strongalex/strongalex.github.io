@@ -171,49 +171,6 @@ report: "https://drive.google.com/file/d/1NY4Khb5JBtzJENFECw4i1LVWxYvGauaG/view?
   </div>
 </div>
 
-<h2>The rest of the pedal box</h2>
-<p>Around the slide, the team worked out the pedals and brake hardware. Moonshine's drivers liked the gas pedal but wanted a stiffer brake pedal, so EV27's brake pedal ratio dropped from 4.3 to 4.04. The rules require two springs on the accelerator where Moonshine had one gas strut, so the accelerator ratio went from 2.32 to 4.61 to keep the same feel.</p>
-<p>Tilton 78-series master cylinders (7/10-inch front, 15/16-inch rear) and a Tilton 900-series balance bar are sized to hit a 65% brake bias. They feed four-piston ISR calipers in front and two-piston ISR calipers in the rear, all with 25 mm pistons. The pedal footprint came down by 0.33 inch so that a 95th-percentile male still fits behind EV27's shorter nose.</p>
-
-<div class="split split--stack">
-  <div class="split__text">
-    <h2>Lighter pedals and a new hard stop</h2>
-    <p>In A-term, FEA at 2,000 N gave minimum factors of safety of 5.42 on the brake pedal and 4.2 on the accelerator pedal. A review in B-term found room to take more weight out, since 4.2 was much higher than necessary. The team cut 3/4-inch slots into the sides of each pedal, away from the bolt holes. That took 0.25 lb off each pedal, or 0.5 lb in total.</p>
-    <p>The lightened pedals went back through FEA at the same 2,000 N. The accelerator pedal was loaded against its positive hard stop and came out at 3.7. The brake pedal study included its pivot, face, master cylinders, and balance bar, and came out at 2.3.</p>
-    <p>The rules require a hard stop on the accelerator in both directions. The A-term negative hard stop had very little contact with the pedal. That raised concerns about the sensor readings, since one degree of variance can cause an accelerator fault. The new stop is a flat face on the pedal that meets a flat face on the accelerator pivot, with 0.15 inch of contact. In FEA, a 2,000 N load on the heel cup stood in for the driver's heel. The hard stop came out at 1.2.</p>
-  </div>
-  <div class="split__media">
-    <div class="media-row" style="--sum:3.3929">
-      <figure style="--ratio:1.0612">
-        <img width="1005" height="947" src="../img/fsae/lightened-pedals.jpg" alt="CAD render of the brake and accelerator pedals with slots cut into their sides">
-        <figcaption>The lightened pedals</figcaption>
-      </figure>
-      <figure style="--ratio:1.3205">
-        <img width="1236" height="936" src="../img/fsae/fea-accel-pedal.jpg" alt="FEA factor of safety plot of the lightened accelerator pedal">
-        <figcaption>Accelerator pedal, 3.7</figcaption>
-      </figure>
-      <figure style="--ratio:1.0112">
-        <img width="816" height="807" src="../img/fsae/fea-brake-pedal.jpg" alt="FEA factor of safety plot of the lightened brake pedal">
-        <figcaption>Brake pedal, 2.3</figcaption>
-      </figure>
-    </div>
-    <div class="media-row" style="--sum:4.1636">
-      <figure style="--ratio:1.4157">
-        <img width="722" height="510" src="../img/fsae/hard-stop-pedal.jpg" alt="CAD close-up of the flat hard stop face on the accelerator pedal">
-        <figcaption>Hard stop face on the pedal</figcaption>
-      </figure>
-      <figure style="--ratio:1.4792">
-        <img width="1102" height="745" src="../img/fsae/hard-stop-pivot.jpg" alt="CAD render of the accelerator pivot with its flat hard stop face">
-        <figcaption>Hard stop face on the pivot</figcaption>
-      </figure>
-      <figure style="--ratio:1.2687">
-        <img width="1138" height="897" src="../img/fsae/fea-hard-stop.jpg" alt="FEA factor of safety plot of the accelerator pedal against its negative hard stop">
-        <figcaption>Negative hard stop, 1.2</figcaption>
-      </figure>
-    </div>
-  </div>
-</div>
-
 <div class="split split--stack">
   <div class="split__text">
     <h2 id="manufacturing">Manufacturing</h2>
@@ -304,7 +261,6 @@ report: "https://drive.google.com/file/d/1NY4Khb5JBtzJENFECw4i1LVWxYvGauaG/view?
       <li>Tighten the pin block bolts.</li>
     </ol>
     <p>The slide moves freely, and the pins are easy to remove and install. It still meets every requirement we set at the start of the project. All that is left on the slide is the tabs and safety wire holes in the bolts.</p>
-    <p>The pedal arms and pivots are next. They will be machined in-house from 6061 aluminum over winter break.</p>
   </div>
   <div class="split__media">
     <figure>
