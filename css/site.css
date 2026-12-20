@@ -6,9 +6,9 @@
   whole, never cropped. Lettering is Barlow, a DIN-style face from road signs and
   industrial labels, with its semi-condensed cut for the name and titles.
 
-  Purple is kept for links, focus rings and hover states, plus one recurring mark: the
-  period from the AF. logo, repeated after the name, page titles and the current page
-  in the menu.
+  Purple is kept for links, focus rings and hover states. The AF mark in the header is
+  purple too, and the period after the name, page titles and the current page in the
+  menu uses the same purple as the mark.
 
   Light and dark themes both come from the single set of light-dark() tokens below.
 */
@@ -49,7 +49,7 @@
   --on-accent: light-dark(#ffffff, #140f22);
   --violet-line: color-mix(in srgb, var(--violet) 45%, transparent);
 
-  --logo-dot: light-dark(#7440c8, #b79cf2); /* the period in the AF. logo, and its repeats */
+  --logo-dot: light-dark(#7440c8, #b79cf2); /* the AF mark, and the purple periods that match it */
   --alert: light-dark(#b73a0e, #ff9b72);      /* notices that need to be seen: red-orange */
 
   --r-sm: 0;
@@ -155,17 +155,7 @@ ul { margin: 0; padding: 0; }
   height: 36px;
 }
 
-.brand__logo { display: block; height: 22px; width: auto; overflow: visible; }
-.brand__ink { fill: var(--ink); }
-
-.brand__dot {
-  fill: var(--logo-dot);
-  transform-box: fill-box;
-  transform-origin: center;
-  transition: transform .5s var(--spring);
-}
-
-.brand:hover .brand__dot { transform: scale(1.18); }
+.brand__logo { display: block; height: 24px; width: auto; fill: var(--logo-dot); }
 
 .site-nav {
   display: flex;
